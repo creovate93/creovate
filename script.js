@@ -1,0 +1,1 @@
+console.log("Creovate Studio Ready 🚀");
